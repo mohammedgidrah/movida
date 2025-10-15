@@ -23,7 +23,7 @@ class ContactController extends Controller
         $messageContent = $validated['message'];
 
         // Send the email
-        Mail::to('m7mdgidrah@gmail.com')->send(new ContactMail($name, $email, $messageContent));
+        Mail::to('info@movidajo.com')->send(new ContactMail($name, $email, $messageContent));
 
         return redirect()->back()->with('success', 'Your message has been sent!');
     }
